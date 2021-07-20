@@ -53,7 +53,7 @@ O campo <b>name</b>
 
 <p>O campo <b>repository</b></p>
 
-<p>O preencha clicando no botão "Archive...". Uma pop-up se abrirá, dando acesso ao sistema de aquivos. Localize o segundo arquivo zip baixado neste tutorial (o arquivo baixado no passo "Downloads Complementares"). Selecione o mesmo e clique em abrir. ** Não se faz necessário realizar a extração dos arquivos no zip, deixe-o compactado** </p>
+<p>O preencha clicando no botão "Archive...". Uma pop-up se abrirá, dando acesso ao sistema de aquivos. Localize o segundo arquivo zip baixado neste tutorial (o arquivo baixado no passo "Downloads Complementares"). Selecione o mesmo e clique em abrir. <b>Não se faz necessário realizar a extração dos arquivos no zip, deixe-o compactado</b< </p>
 
 <p>Clique em add para concluir este passo.</p>
 
